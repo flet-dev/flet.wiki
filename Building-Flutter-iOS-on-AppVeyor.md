@@ -207,6 +207,18 @@ Encoding GitHub token to clone match repo:
 echo -n "<username>:<personal-access-token>" | base64
 ```
 
+### Configuring connection to App Store Connect
+
+To allow CI process accessing App Store Connect we have to set three environment variables:
+
+* `APP_STORE_CONNECT_API_KEY_ISSUER_ID`
+* `APP_STORE_CONNECT_API_KEY_KEY_ID`
+* `APP_STORE_CONNECT_API_KEY_KEY`
+
+Articles:
+* [Using App Store Connect API with Fastlane Match](https://sarunw.com/posts/using-app-store-connect-api-with-fastlane-match/)
+* [iOS: using App Store Connect API with fastlane](https://pgu.dev/2021/06/26/app-store-connect-access-key.html)
+
 ## Troubleshooting
 
 * [Getting UDID](https://www.sourcefuse.com/blog/how-to-find-udid-in-the-new-iphone-xs-iphone-xr-and-iphone-xs-max/#:~:text=iOS%20App%20Development%3F-,Your%20UDID%20is%20a%20unique%20identifier%20that%20Apple%20uses%20to,releases%20of%20iOS%20for%20testing.)
