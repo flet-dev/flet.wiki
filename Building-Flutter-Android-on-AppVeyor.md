@@ -81,3 +81,17 @@ A new `fastlane` directory will be create with two files in it:
 Update `Appfile` and change `app_identifier` with your App's ID, e.g. `com.{your-company}.{your-product}`.
 
 Leave the contents of `Fastfile` as is for now.
+
+## Configure Java Key Store (.jks) for CI
+
+```
+base64 -i ~/upload-keystore.jks
+```
+
+Set encoded content to `JKS_BASE64` environment variable.
+
+## Configure `supply` JSON key for CI
+
+```
+base64 -i ~/flet-supply-gcp-service-account.json
+```
