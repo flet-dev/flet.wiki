@@ -19,5 +19,5 @@ View -> Tool windows -> Logcat
 Deploy device-specific APK to a connected device:
 
 ```
-~/Library/Android/sdk/platform-tools/adb install-multiple base.apk config.en.apk config.arm64_v8a.apk
+~/Library/Android/sdk/platform-tools/adb -s <device> install-multiple base.apk config.en.apk config.arm64_v8a.apk
 ```
