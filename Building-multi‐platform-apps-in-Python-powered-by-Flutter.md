@@ -53,13 +53,4 @@ Flet app consists of "backend" and "frontend" parts. Backend is a Python runtime
 
 For desktop and mobile both backend and frontend are parts of the same app (embedded Python runtime inside a Flutter host) and for web Flutter frontend is running in the browser and communicates with Python backend on the server via WebSockets.
 
-## 4. Discussion: One or two sentences describing the problem you solved, lessons to be
-learned, and any recommendations
-
-Created framework.
-
-Developers like Flutter, developers like Flet.
-
-A lot of challenges to solve. Mainly packaging for mobile.
-
-Work with Kivy and Beeware, PEPs to make iOS/Android part of Python standard - important for our project.
+Flet does not only adds an awesome UI to a Python app, but it also solves the problem of packaging Python app, all its dependencies and Python runtime into a standalone app bundle that will be delivered to an end user and run in desktop, mobile or web environment. Running Python on mobile devices is the biggest challenge, mainly because of 3rd-party Python packages written in C, Rust or other compiled language. Flet collaborates with companies like Kivy and Beeware bringing their multi-year experience of running Python on mobile devices. Acceptance of (PEP 730)[https://peps.python.org/pep-0730/] and [PEP 738](https://peps.python.org/pep-0738/) will soon add iOS and Android as Python supported platforms and further extend the reach of Python on mobile platforms.
