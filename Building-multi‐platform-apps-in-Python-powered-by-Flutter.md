@@ -4,18 +4,7 @@ Why another UI library for Python? Unlike other UI frameworks for Python Flet do
 
 Flet brings the power of Flutter to Python developers - for free. UI developed with Flet looks aesthetically pleasant, it's adaptive, responsive, localizable and accessible. Flet provides more than 100+ controls and could be easily extended with a wide array of 3rd-party packages and plugins provided by a vast Flutter ecosystem.
 
-...
-
- and become a multi-platform  inside Google is a powerful multi-platform 
-
-
-
-Started as web framework. Fluent UI - not multi-platform, not awesome.
-
-People like Flutter. 
-
-## 2. Case presentation: Introduce the raw data, details on how you use Python, and code
-examples
+How easy to use Flet?
 
 Flet UI is built of stateful controls which fire events triggered by user interaction.
 In event handlers developer updates control properties thus mutating user interface.
@@ -38,21 +27,37 @@ def main(page: ft.Page):
 ft.app(main)
 ```
 
-Simple program in Flet.
+To run the code above as a desktop app:
 
-How to run it as a desktop, web and on mobile.
+```
+flet run app.py
+```
 
-Adaptive UI picture?
+To run the same app as a web app:'
 
-How to package.
+```
+flet run --web app.py
+```
 
-## 3. Outcome: what you found and how it solves the problem
+To test the app on iOS or Android there is "Flet" app in both App Store and Google Play that could be installed on a user device:
 
-Python is run "inside" Flutter app and Python app communicates with Flutter via JSON API.
+[IOS AND ANDROID SCREENSHOTS]
+
+How does Flet work?
+
+Flet app consists of "backend" and "frontend" parts. Backend is a Python runtime running user app and frontend is a Flutter app rendering the user interface. Frontend and backend are communicating via JSON protocol. Every change to app controls is encoded into JSON and transmitted to a frontend. User interactions on a frontend are transmitted as control events to backend.
+
+[DIAGRAM]
+
+For desktop and mobile both backend and frontend are parts of the same app (embedded Python runtime inside a Flutter host) and for web Flutter frontend is running in the browser and communicates with Python backend on the server via WebSockets.
 
 ## 4. Discussion: One or two sentences describing the problem you solved, lessons to be
 learned, and any recommendations
 
 Created framework.
+
+Developers like Flutter, developers like Flet.
+
+A lot of challenges to solve. Mainly packaging for mobile.
 
 Work with Kivy and Beeware, PEPs to make iOS/Android part of Python standard - important for our project.
