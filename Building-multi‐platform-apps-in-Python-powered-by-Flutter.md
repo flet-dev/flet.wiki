@@ -47,7 +47,7 @@ How does Flet work?
 
 Flet app consists of "backend" and "frontend" parts. Backend is a Python runtime running user app and frontend is a Flutter app rendering the user interface. Frontend and backend are communicating via JSON protocol. Every change to app controls is encoded into JSON and transmitted to a frontend. User interactions on a frontend are transmitted as control events to backend.
 
-[DIAGRAM]
+![flet-highlevel-diagram-v2](https://github.com/flet-dev/flet/assets/5041459/eb629f44-4204-4068-b18c-68ec2478aaca)
 
 For desktop and mobile both backend and frontend are parts of the same app (embedded Python runtime inside a Flutter host) and for web Flutter frontend is running in the browser and communicates with Python backend on the server via WebSockets.
 
