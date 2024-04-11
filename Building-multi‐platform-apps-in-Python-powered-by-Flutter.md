@@ -22,7 +22,21 @@ In event handlers developer updates control properties thus mutating user interf
 
 Here is a simple Flet program which prompts user for a name and outputs the greeting:
 
+```python
+import flet as ft
 
+def main(page: ft.Page):
+
+    def btn_click(e):
+        page.clean()
+        page.add(ft.Text(f"Hello, {txt_name.value}!"))
+
+    txt_name = ft.TextField(label="Your name")
+
+    page.add(txt_name, ft.ElevatedButton("Say hello!", on_click=btn_click))
+
+ft.app(main)
+```
 
 Simple program in Flet.
 
