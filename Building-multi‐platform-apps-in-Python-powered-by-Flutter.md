@@ -1,4 +1,4 @@
-Flet allows Python developers to easily add an awesome user interface to their apps and package them to run on web, desktop, and mobile devices - all with a single code base.
+Flet allows Python developers to easily implement awesome user interface in their apps and package them to run on web, desktop, and mobile devices - all with a single code base.
 
 Why another UI library for Python? Unlike other UI frameworks for Python, Flet does not implement UI widgets from scratch or wrap native platform controls; instead, it relies on the Flutter framework by Google. Initially born as a mobile framework, Flutter recently received a serious push from Google with added support for web and desktops.
 
