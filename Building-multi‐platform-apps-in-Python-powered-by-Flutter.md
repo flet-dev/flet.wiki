@@ -39,7 +39,7 @@ To run the same app as a web app:'
 flet run --web app.py
 ```
 
-To test the app on iOS or Android there is "Flet" app in both App Store and Google Play that could be installed on a user device:
+To test the app on iOS or Android there is "Flet" app in both App Store and Google Play that could be installed on a user device.
 
 [IOS AND ANDROID SCREENSHOTS]
 
