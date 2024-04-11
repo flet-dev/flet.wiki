@@ -41,13 +41,15 @@ flet run --web app.py
 
 To test the app on iOS or Android there is "Flet" app in both App Store and Google Play that could be installed on a user device.
 
-[IOS AND ANDROID SCREENSHOTS]
+Here is an example of adaptive Flet UI that uses iOS style on iPhone and Material design language on Android:
+
+<img src="https://github.com/flet-dev/flet/assets/5041459/ac46f1e7-1cb9-44fb-a036-e850560ee14c" width="200"/> <img src="https://github.com/flet-dev/flet/assets/5041459/31394c1a-04fe-41bc-8eed-ad5e9f5cc089" width="190"/>
 
 How does Flet work?
 
 Flet app consists of "backend" and "frontend" parts. Backend is a Python runtime running user app and frontend is a Flutter app rendering the user interface. Frontend and backend are communicating via JSON protocol. Every change to app controls is encoded into JSON and transmitted to a frontend. User interactions on a frontend are transmitted as control events to backend.
 
-![flet-highlevel-diagram-v2](https://github.com/flet-dev/flet/assets/5041459/eb629f44-4204-4068-b18c-68ec2478aaca)
+<img src="https://github.com/flet-dev/flet/assets/5041459/eb629f44-4204-4068-b18c-68ec2478aaca" width="50%" />
 
 For desktop and mobile both backend and frontend are parts of the same app (embedded Python runtime inside a Flutter host) and for web Flutter frontend is running in the browser and communicates with Python backend on the server via WebSockets.
 
