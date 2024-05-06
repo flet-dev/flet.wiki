@@ -1,6 +1,6 @@
-## Converting `.dylib`s to a framework
+## Converting `.dylib` to a framework
 
-* Merge package `.dylib`s with `lipo` into a framework for every architecture:
+* Use `lipo` command to create a framework library from `.dylib` for every architecture:
   * `ios-arm64`
   * `ios-arm64-simulator`
   * `ios-x86_64-simulator`
