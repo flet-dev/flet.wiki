@@ -38,3 +38,9 @@ Fix library name:
 ```
 install_name_tool -id @rpath/<name>.framework/<name> <name>
 ```
+
+Check library exported functions - [nm](https://www.unix.com/man-page/osx/1/nm/):
+
+```
+nm -gU <library>
+```
