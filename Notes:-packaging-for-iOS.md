@@ -48,6 +48,7 @@ Sources:
 * https://medium.com/walmartglobaltech/ios-library-bundle-and-frameworks-8fdc0aac6952
 * https://developer.apple.com/library/archive/technotes/tn2435/_index.html
 * https://github.com/beeware/Python-Apple-support/blob/main/patch/Python/Python.patch#L89
+* https://itwenty.me/posts/01-understanding-rpath/
 
 ## Commands
 
