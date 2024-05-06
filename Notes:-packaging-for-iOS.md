@@ -26,3 +26,15 @@ xcodebuild -create-xcframework \
   -framework ios-arm64-simulator/a.framework \
   -output a.xcframework
 ```
+
+Fix library references - [install_name_tool](https://www.unix.com/man-page/osx/1/install_name_tool/):
+
+```
+install_name_tool -change <old-reference> <new-reference> <library>
+```
+
+Fix library name:
+
+```
+install_name_tool -id @rpath/<name>.framework/<name> <name>
+```
