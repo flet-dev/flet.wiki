@@ -1,3 +1,52 @@
+## Converting `.dylib`s to a framework
+
+* Merge package `.dylib`s with `lipo` into a framework for every architecture:
+  * `ios-arm64`
+  * `ios-arm64-simulator`
+  * `ios-x86_64-simulator`
+* Change frameworks library names with `install_name_tool`.
+* Create `Info.plist` for every framework library in `<arch>/<package>.framework` directory:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>CFBundleName</key>
+        <string>{python-package-name}</string>
+        <key>CFBundleIdentifier</key>
+        <string>com.{company_name}.{python-package-name}</string>
+        <key>CFBundleVersion</key>
+        <string>{python-package-version}</string>
+        <key>CFBundleShortVersionString</key>
+        <string>{python-package-version}</string>
+        <key>CFBundleExecutable</key>
+        <string>{python-package-name}</string>
+        <key>CFBundleSupportedPlatforms</key>
+        <array>
+            <string>iPhoneOS</string>
+        </array>
+        <key>MinimumOSVersion</key>
+        <string>12.0</string>
+        <key>CFBundleDevelopmentRegion</key>
+        <string>en</string>
+        <key>CFBundlePackageType</key>
+        <string>FMWK</string>
+        <key>CFBundleInfoDictionaryVersion</key>
+        <string>6.0</string>
+    </dict>
+</plist>
+```
+
+Sources:
+* https://stackoverflow.com/questions/48701584/how-to-properly-embed-3rd-party-dylib-files-in-ios-app-project-for-app-store-re
+* https://stackoverflow.com/questions/53818772/embedding-a-dylib-inside-a-framework-for-ios/62962630#62962630
+* https://stackoverflow.com/questions/2985315/using-install-name-tool-whats-going-wrong
+* https://medium.com/@donblas/fun-with-rpath-otool-and-install-name-tool-e3e41ae86172
+* https://medium.com/walmartglobaltech/ios-library-bundle-and-frameworks-8fdc0aac6952
+* https://developer.apple.com/library/archive/technotes/tn2435/_index.html
+* https://github.com/beeware/Python-Apple-support/blob/main/patch/Python/Python.patch#L89
+
 ## Commands
 
 Check what architectures are embedded into a library/executable - [file](https://www.unix.com/man-page/osx/1/file/):
