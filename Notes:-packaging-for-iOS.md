@@ -39,6 +39,7 @@
 ```
 
 * Merge multiple `.framework` into `.xcframework` with `xcodebuild -create-xcframework`.
+* Remove `rpath`s of references frameworks from `serious_python_darwin`.
 
 Sources:
 * https://stackoverflow.com/questions/48701584/how-to-properly-embed-3rd-party-dylib-files-in-ios-app-project-for-app-store-re
@@ -79,13 +80,13 @@ xcodebuild -create-xcframework \
   -output a.xcframework
 ```
 
-Fix library references - [install_name_tool](https://www.unix.com/man-page/osx/1/install_name_tool/):
+Change library references - [install_name_tool](https://www.unix.com/man-page/osx/1/install_name_tool/):
 
 ```
 install_name_tool -change <old-reference> <new-reference> <library>
 ```
 
-Fix library name:
+Change library name:
 
 ```
 install_name_tool -id @rpath/<name>.framework/<name> <name>
