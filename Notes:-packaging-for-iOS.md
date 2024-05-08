@@ -50,6 +50,7 @@ Sources:
 * https://developer.apple.com/library/archive/technotes/tn2435/_index.html
 * https://github.com/beeware/Python-Apple-support/blob/main/patch/Python/Python.patch#L89
 * https://itwenty.me/posts/01-understanding-rpath/
+* https://github.com/PyO3/maturin/issues/1742#issuecomment-2099461241
 
 ## Commands
 
