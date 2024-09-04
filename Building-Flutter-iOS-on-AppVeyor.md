@@ -155,6 +155,10 @@ Run:
 bundle exec fastlane match
 ```
 
+## Re-newing certs locally and in GitHub repo
+
+https://stackoverflow.com/a/56180645
+
 ## Configuring iOS project
 
 You are still in `ios` directory.
