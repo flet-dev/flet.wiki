@@ -107,3 +107,9 @@ To download "adhoc" profile:
 ```
 bundle exec fastlane match adhoc
 ```
+
+## Test build
+
+```
+FLET_PACKAGE_VERSION=0.0.1 FLET_PACKAGE_BUILD_NUMBER=1 bundle exec fastlane build_ipa
+```
