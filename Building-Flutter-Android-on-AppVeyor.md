@@ -101,3 +101,9 @@ base64 -i ~/flet-supply-gcp-service-account.json
 ```
 bundle exec fastlane match
 ```
+
+To download "adhoc" profile:
+
+```
+bundle exec fastlane match adhoc
+```
