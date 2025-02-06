@@ -95,3 +95,9 @@ Set encoded content to `JKS_BASE64` environment variable.
 ```
 base64 -i ~/flet-supply-gcp-service-account.json
 ```
+
+## Syncing certificates and profiles
+
+```
+bundle exec fastlane match
+```
